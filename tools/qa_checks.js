@@ -11,7 +11,7 @@ async () => {
   r.wide=[];
   for (const e of document.querySelectorAll('body *')){
     const b=e.getBoundingClientRect(); const cs=getComputedStyle(e);
-    if(b.width>0 && (b.right>W+1 || b.left< -1) && cs.position!=='fixed'){
+    if(b.width>0 && (b.right>W+1 || (b.left< -1 && b.right>0)) && cs.position!=='fixed'){
       let p=e.parentElement, clipped=false;
       while(p){const pc=getComputedStyle(p); if(pc.overflowX==='hidden'||pc.overflowX==='clip'||pc.overflow==='hidden'){ if(p!==document.body&&p!==document.documentElement){clipped=true;break;} } p=p.parentElement;}
       if(!clipped) r.wide.push(e.tagName+'.'+(e.className||'').toString().slice(0,30)+' '+Math.round(b.left)+'-'+Math.round(b.right));
