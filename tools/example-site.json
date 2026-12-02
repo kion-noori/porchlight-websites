@@ -1,0 +1,59 @@
+{
+  "slug": "example-lawn-co",
+  "name": "Example Lawn Co.",
+  "brand1": "Example",
+  "brand2": "Lawn Co.",
+  "phone": "(555) 010-0123",
+  "rating": "4.9",
+  "count": "XX",
+  "titletail": "Lawn Care in Exampleville, FL",
+  "desc": "Example Lawn Co.: mowing, edging, hedge trimming and yard clean-ups in Exampleville, FL. Made-up business used to show a Porchlight draft. Call (555) 010-0123.",
+  "ogdesc": "Mowing, edging, hedge trimming and yard clean-ups in Exampleville, FL. (Made-up example business.)",
+  "eyebrow": "Exampleville, FL · Lawn care",
+  "h1": "A tidy yard, <em>every week.</em>",
+  "lead": "Mowing, edging, hedges and yard clean-ups from Pat at Example Lawn Co. This is a made-up business used as a template.",
+  "svch2": "Lawn care and yard work",
+  "services": [
+    ["🌱", "Weekly mowing", "Mowed, edged and blown clean on the same day."],
+    ["✂️", "Hedge trimming", "Hedges and bushes trimmed and kept neat."],
+    ["🌼", "Mulch & beds", "Fresh mulch and tidy flower beds."],
+    ["🍂", "Yard clean-ups", "Leaves and branches hauled away."],
+    ["🌴", "Palm trimming", "Palms trimmed back for the season."],
+    ["🧹", "One-time jobs", "Overgrown yard? Call and ask."]
+  ],
+  "photos": [
+    {"n": "01", "name": "work-front-lawn", "cls": "wide", "alt": "Placeholder image for a front lawn photo", "cap": "Front lawn (placeholder)"},
+    {"n": "02", "name": "work-mulch-bed", "cls": "port", "alt": "Placeholder image for a mulched bed photo", "cap": "Mulched bed (placeholder)"},
+    {"n": "03", "name": "work-hedges", "cls": "port", "alt": "Placeholder image for a trimmed hedge photo", "cap": "Trimmed hedges (placeholder)"},
+    {"n": "04", "name": "work-walkway", "cls": "sq", "alt": "Placeholder image for a walkway photo", "cap": "Walkway (placeholder)"},
+    {"n": "05", "name": "work-backyard", "cls": "sq", "alt": "Placeholder image for a backyard photo", "cap": "Backyard (placeholder)"}
+  ],
+  "og": {"n": "01", "center": [0.5, 0.5]},
+  "hero": "hero.jpg",
+  "whyeye": "Why neighbors call Pat",
+  "why": [
+    ["4.9", "Example rating", "The rating and review count come from the business's own Google page, copied exactly."],
+    ["⏰", "Shows up on time", "Short, true statements that customers actually repeat in their reviews."],
+    ["💬", "Easy to reach", "Only what real reviews mention goes here, nothing invented."],
+    ["🧹", "Cleans up after", "Example text for the template."]
+  ],
+  "reviews": [
+    ["This is an example review. In a real draft this is a customer's own words, copied from the business's Google page.", "Example Customer A"],
+    ["Another made-up review for the template. Real drafts never invent or reword reviews.", "Example Customer B"],
+    ["A third made-up review so the layout shows a full grid.", "Example Customer C"]
+  ],
+  "areah2": "Serving Exampleville and nearby",
+  "areap": "Not sure if we cover your street? Just call and ask.",
+  "mapq": "Exampleville%2C%20FL",
+  "mapz": 12,
+  "maptitle": "Map of Exampleville, Florida",
+  "contactp": "The fastest way to reach us is a call or text. Tell us what needs doing and we'll get back to you.",
+  "addr": "Serving Exampleville, FL",
+  "hours": "Hours: Mon-Sat, 8am-5pm (example)",
+  "footcity": "Exampleville, FL",
+  "pal": {
+    "ink": "#12301f", "slate": "#1d4a30", "accent": "#2f7d4a", "deep": "#25643b", "sun": "#e8b84a",
+    "cream": "#eef5ea", "paper": "#f7fbf4", "mut": "#4f6657", "line": "#d3e4cf", "rgb": "47,125,74",
+    "bar": "#0e2417", "ov": "10,30,18", "em": "#b9e6a8", "hover": "#cfe6c8", "ico": "#dff0d8", "c2": "#1f5a36", "foot": "#0a1a11"
+  }
+}
