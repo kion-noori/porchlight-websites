@@ -23,7 +23,7 @@
 <meta name="theme-color" content="#1F2A44">
 <meta name="robots" content="index, follow">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"Porchlight Websites","url":"https://porchlightwebsites.com/","email":"hello@porchlightwebsites.com","logo":"https://porchlightwebsites.com/img/logo.svg","image":"https://porchlightwebsites.com/og.jpg","description":"Simple websites for local service businesses, like landscapers and handymen, with a free draft first.","founder":{"@type":"Person","name":"Kion"},"priceRange":"$29/month"}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Porchlight Websites","url":"https://porchlightwebsites.com/","email":"porchlightwebsites@gmail.com","logo":"https://porchlightwebsites.com/img/logo.svg","image":"https://porchlightwebsites.com/og.jpg","description":"Simple websites for local service businesses, like landscapers and handymen, with a free draft first.","founder":{"@type":"Person","name":"Kion"},"priceRange":"$29/month"}
 </script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css?v=20261123d">
@@ -105,10 +105,6 @@
     <div class="wrap">
       <h2>Who's behind this</h2>
       <div class="about-card">
-        <picture>
-          <source srcset="img/kion.webp?v=3" type="image/webp">
-          <img class="about-photo" src="img/kion.jpg?v=3" alt="Kion Noori" width="400" height="400" decoding="async">
-        </picture>
         <div class="about-copy">
           <h3>Kion Noori</h3>
           <p>Hi, I'm Kion. I started Porchlight Websites to give local service businesses a simple, good-looking website without the big price tag or contract. You'll work with me directly, and I'm happy to change anything until it feels right.</p>
@@ -180,7 +176,7 @@
         <button class="btn btn-big" type="submit">Request your free draft</button>
         <p class="form-status" id="lead-status" role="status" hidden></p>
       </form>
-      <p class="fine fallback">Or email me: <a class="email-link" href="mailto:hello@porchlightwebsites.com?subject=Free%20website%20draft">hello@<wbr>porchlightwebsites.com</a></p>
+      <p class="fine fallback">Or email me: <a class="email-link" href="mailto:porchlightwebsites@gmail.com?subject=Free%20website%20draft">porchlightwebsites@<wbr>gmail.com</a></p>
     </div>
   </section>
 </main>
@@ -204,7 +200,7 @@
   }
   var params=new URLSearchParams(location.search);
   if(params.get("draft")==="sent") show("ok","Thanks — I got your request and will be in touch.");
-  if(params.get("draft")==="error") show("err","Something went wrong. Please try again, or email hello@porchlightwebsites.com.");
+  if(params.get("draft")==="error") show("err","Something went wrong. Please try again, or email porchlightwebsites@gmail.com.");
   form.addEventListener("submit", function(e){
     e.preventDefault();
     var data=new FormData(form);
@@ -222,10 +218,10 @@
           form.reset();
           show("ok","Thanks — I got your request and will be in touch.");
         } else {
-          show("err",(res.j && res.j.error) || "Something went wrong. Please email hello@porchlightwebsites.com.");
+          show("err",(res.j && res.j.error) || "Something went wrong. Please email porchlightwebsites@gmail.com.");
         }
       })
-      .catch(function(){ show("err","Something went wrong. Please email hello@porchlightwebsites.com."); })
+      .catch(function(){ show("err","Something went wrong. Please email porchlightwebsites@gmail.com."); })
       .then(function(){ btn.disabled=false; });
   });
 })();
